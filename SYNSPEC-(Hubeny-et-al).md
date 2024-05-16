@@ -14,6 +14,8 @@ There is a few codes in astrophysics that so well documented as Tlusty and Synsp
 
 Still, there are many tasks that require only a small portion of the codes, so this extensive documentation may sometimes be a bit confusing. One such task, that I will focus on, is modeling of cool stars in LTE.
 
+Check this file [[file|https://github.com/nikolavitas/idl/blob/trunk/molecular/molecules.pro]]
+
  
 
 **Q: I want to sythetize LTE spectra of an M dwarf. What is the workflow?**
