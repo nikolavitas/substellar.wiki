@@ -1,4 +1,4 @@
-`6000. 4.0
+6000. 4.0
  T  F                 ! LTE,  LTGRAY
  'tab.nst'            ! name of file containing non-standard flags
 *
@@ -89,4 +89,3 @@
   26    3     1      1      0      0    'Fe 4' ' '
    0    0     0     -1      0      0    '    ' ' '
 *
-`
