@@ -53,5 +53,4 @@ Synspec and Tlusty work with a system of ASCII files that must be specified in a
 
 
 
-[[fort.5|File fort.5]]
- (standard input file)
+[[fort.5|File fort.5]] (**standard input file**) <span style="color:red">Here we specify which atomic species contribute to the opacity table and how.</span>
