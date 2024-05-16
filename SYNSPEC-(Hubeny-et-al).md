@@ -51,4 +51,7 @@ To compute an opacity table one needs to provide the following:
 
 Synspec and Tlusty work with a system of ASCII files that must be specified in a certain format. The file types are distinguished by there numerical extensions. This system goes back to the early days FORTRAN and it is actually fairly useful, although often a nightmare for a user. As two codes can exchange information (Tlusty provides models for Synspec, Synspec provides opacity tables for Tlusty), same file can be input of one code and output of another. Luckily, the numeration of the files is unique and, at this place, we list all files used by the two codes. 
 
-fort.5 (standard input file)
+
+
+[[fort.5|File fort.5]]
+ (standard input file)
