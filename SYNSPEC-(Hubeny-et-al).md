@@ -1,0 +1,1 @@
+Synspec is a numerical code for computing synthetic spectra from a given 1D model atmosphere.
